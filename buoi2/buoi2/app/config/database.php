@@ -3,7 +3,7 @@ class Database {
     private $host = "localhost";
     private $db_name = "my_store";
     private $username = "root";
-    private $password = "thanhduy1904@";
+    private $password = "";
     public $conn;
 
     public function getConnection() {
